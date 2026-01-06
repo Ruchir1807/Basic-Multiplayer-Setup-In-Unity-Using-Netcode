@@ -57,7 +57,7 @@ public class PlayerNetwork : NetworkBehaviour
             
             //randomNumber.Value = new MyCustomData { _int = 100, _bool = false, _message = "Value changes here!"};
             
-            a//TestClientRpc(new ClientRpcParams { Send = new ClientRpcSendParams { TargetClientIds = new List<ulong> { 1 } } } ); //targets clients with specific id's
+            //TestClientRpc(new ClientRpcParams { Send = new ClientRpcSendParams { TargetClientIds = new List<ulong> { 1 } } } ); //targets clients with specific id's
         }
 
         if (Input.GetKeyDown(KeyCode.Y)) {
